@@ -12,7 +12,7 @@ Helps writers practice taking ideas from concept to  eshed out stories.
 ###3D Programmers
 Helps programmers stay sharp with coding and concept design.
 ###Film makers
-Use concept generator to spark ideas for  lms or to create characters to  t in stories. Literally anyone
+Use concept generator to spark ideas for lms or to create characters to t in stories. Literally anyone
 who wants to hone skills and practice communicating a concept.
 ##How will this relate to my thesis studies?
 This will be an example of how vector illustration can be used effectively in the area of website design. I want to incorporate vector illustration into the design of the website itself to serve as
